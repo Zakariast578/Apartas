@@ -1,2 +1,2 @@
 # Apartas
-ALXAMDU LILLAH, Haaf ayu imaraya projectigan lknse insha Allah waaxa rajena ina dhamendone
+ALXAMDU LILLAH, Haaf ayu imaraya projectigan lknse insha Allah waaxa rajena ina dhamendone Xiliyada soo socda
